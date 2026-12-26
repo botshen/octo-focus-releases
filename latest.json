@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.10.2",
+  "tag_name": "v0.17.0",
   "draft": false,
   "prerelease": false,
-  "body": "<!-- octo-focus-update-v1:52:gEb1KjXzE2doD5F+A73X+PO6Ma1O2k5OgGpxeanfLhPIO9EVgKG4afJ4oYAOUvCffNniWPk6XTEbZ93Gs4zLDA== -->",
+  "body": "<!-- octo-focus-update-v1:83:KTSNSy8zK67noWrErox6lE1qpVWVZuGoICKsvP3yYB8O1QOETynl62wCVoSjuN+D1Rb6rqFP40ud5OgzVMYxAg== -->",
   "assets": [
     {
       "state": "uploaded",
-      "name": "Octo-Focus-0.10.2-macOS-Apple-Silicon.dmg",
-      "size": 11143374,
-      "digest": "sha256:b6b06ea8acded7fa02947d7131641961ab5d160484d9b8bd747acc6ba8801bd1"
+      "name": "Octo-Focus-0.17.0-macOS-Apple-Silicon.dmg",
+      "size": 11127608,
+      "digest": "sha256:88ef8723d1b28de4c3ed1a85c31dd68b2e1f32ba5c8ffc153746cba6fe19ce25"
     }
   ]
 }
